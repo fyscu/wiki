@@ -2,13 +2,16 @@
 title: 安装 Adobe 与 AutoCAD
 description: 使用软件厂商的安装入口，检查设备要求、课程版本和教育许可。
 doc_id: 01m1zwvt7md7qx81cnshremymb
-manual_pages: [201, 207]
+manual_pages:
+  - 201
+  - 207
 owners:
   - maintenance-team
 tags:
   - 软件安装
   - 历史资料
   - 许可
+updated: ''
 ---
 
 # 安装 Adobe 与 AutoCAD
@@ -27,7 +30,7 @@ tags:
 
 ## AutoCAD 安装
 
-AutoCAD 是许多工科生都会用到的软件，下面我们以 AutoCAD 2018 为例进行讲解。
+AutoCAD 是许多工科生都会用到的软件，下面我们以 AutoCAD 2018 为例进行讲解
 
 **1.** 双击打开官方安装程序，然后选择安装解压路径。
 
