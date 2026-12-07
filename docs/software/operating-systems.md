@@ -75,4 +75,38 @@ Linux 可通过 Wine、Proton 等兼容层运行部分 Windows 应用，也可�
 
 Linux 同时具有字符界面和图形界面。在字符界面用户可以通过键盘输入相应的指令来进行操作。Linux 桌面环境建立在 X11 或 Wayland 等显示协议之上，提供窗口、图标和鼠标操作等图形界面，使用方式与 Windows、macOS 类似，但在细节和交互习惯上各有特点。
 
+## 系统与硬件的绑定及其松动
+
+操作系统通常与特定硬件平台深度绑定：macOS 运行在苹果设备上，Windows 主要面向 x86 个人计算机，iOS 则限定于 iPhone 与 iPad。这种绑定既来自驱动与启动链适配，也来自许可协议的限制。围绕这种绑定，社区发展出四类技术路线：兼容层在系统调用层面翻译（WSL 1、Wine、Darling）、容器共享宿主内核（Waydroid）、共内核在同一硬件上并列运行两个系统（XNULinux）、引导层移植直接启动另一系统的内核（黑苹果、UniXNU、Asahi Linux）。近年 AI 辅助逆向工程与驱动开发的普及，使这类项目的进展明显加快。
+
+下表按“客户系统 × 宿主平台”列出代表性的项目：
+
+| 客户系统 ＼ 宿主平台 | Windows / Linux（x86 PC） | macOS（苹果设备） | 非苹果 ARM 设备 | Linux 桌面 |
+| --- | --- | --- | --- | --- |
+| **Windows** | 原生安装 | 虚拟机（Parallels、UTM）或 Boot Camp | Windows on ARM（树莓派，社区驱动） | Wine 兼容层、虚拟机 |
+| **Linux** | WSL、双系统 | Asahi Linux 原生启动 | 各类 ARM 发行版 | 原生 |
+| **macOS** | OpenCore 黑苹果；虚拟机受许可限制，但有解锁方案 | 原生 | UniXNU；XNULinux 共内核 | XNULinux |
+| **Android** | Android-x86、Bliss OS、FydeOS等 | 虚拟机 | 原生 | Waydroid 容器 |
+| **iOS** | — | Xcode 模拟器 | UniXNU、hackios | — |
+
+### Linux 向其他平台的移植
+
+Asahi Linux 为 Apple Silicon Mac 提供原生 Linux 支持，2021 年启动，以 Fedora Asahi Remix 形式发行。2026 年 M3、M3 Pro 与 M3 Max 已转为全面可用，摄像头、麦克风、USB、Wi-Fi、蓝牙与硬件视频解码均可工作；M3 的 GPU 3D 加速仍在开发，M4 与 M5 目前仅达到文本终端引导程度。WSL 走的是另一条路径：WSL 1 由微软实现 Linux 系统调用兼容层，WSL 2 改为在轻量虚拟机中运行完整 Linux 内核，2025 年主要代码开源。
+
+### macOS 向其他平台的移植
+
+x86 平台上的黑苹果以 Clover、OpenCore 等引导程序模拟苹果固件环境，配合 Lilu、WhateverGreen、AppleALC 等驱动注入框架启动 macOS。OpenCore 由 Acidanthera 团队维护，采用 BSD 许可，是当前主流方案；随着苹果转向 Apple Silicon，macOS 新版本逐步移除 Intel 平台代码，这条路线随之收窄。ARM 方向更为活跃：UniXNU 提供通用的 UEFI 环境与驱动加载框架，按主仓库、芯片平台、设备仓库分层协作，已在骁龙 SM8550 设备上实现触控与 Adreno GPU 加速；XNULinux 则把 XNU 内核编译为 Linux 内核模块，由 Linux 提供内存、定时器、文件、网络与 GPU 资源，使 macOS 桌面与 Linux 在同一颗 ARM 芯片上并列运行。
+
+### Android 向其他平台的移植
+
+Waydroid 用 LXC 容器与 Binder 接口在 Linux 桌面上运行完整 Android 用户空间，与宿主共享内核和显卡，应用以独立窗口出现，支持剪贴板互通与硬件加速；项目采用 GPL-3.0 许可，2026 年进入 Ubuntu 官方源。把 Android 装进 PC 的项目中，Android-x86 的最后稳定版停留在 2020 年的 9.0-r2，FydeOS 基于 ChromiumOS 并持续更新，更适合作为日常可用的方案。
+
+### Windows 向其他平台的移植
+
+Windows on ARM 原生支持高通 Snapdragon 等平台。在树莓派等开发板上运行 Windows 依赖社区项目 WOA-Deployer-Rpi：它提供 EDK2 UEFI 固件与驱动注入工具，使 ARM64 Windows 镜像能够启动，但 GPU 加速与视频编解码等环节仍不完整。反向的兼容路线同样普遍：Wine 与 Proton 在 Linux 和 macOS 上运行 Windows 应用，无需安装 Windows 本身。
+
+### 边界与现状
+
+这些项目共同表明，操作系统与设备的绑定可以通过重建启动链、补齐内核与驱动适配来解除。实际可用性仍受驱动覆盖、稳定性与许可协议约束：苹果的最终用户许可协议允许在自有苹果设备上运行 macOS 虚拟机，对非苹果硬件上的 macOS 安装则有明确限制；多数 ARM 移植项目处于早期阶段，主要面向底层技术研究与跨平台开发测试。
+
 延伸阅读 [双系统安装与启动](dual-boot-virtualization.md)和[创建和使用虚拟机](../development/virtual-machines.md)。
