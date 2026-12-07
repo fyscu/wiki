@@ -6,7 +6,7 @@ manual_pages: [160, 165]
 
 # 创建和使用虚拟机
 
-首先说一下虚拟机吧，虚拟机指通过软件模拟的具有完整硬件系统功能的、独立运行的计算机系统。目前流行的虚拟机软件有 VMware、Virtual Box 和 Virtual PC。
+虚拟机是通过软件模拟出完整硬件环境、并在其中独立运行的计算机系统。常用的桌面虚拟机软件有 VMware Workstation（自 2024 年起对个人、教育和商业用途免费）和 Oracle VirtualBox（开源免费）；Windows 专业版和企业版内置 Hyper-V，服务器环境还可使用 Proxmox VE。
 
 虚拟机的常用用途：
 
@@ -18,40 +18,46 @@ manual_pages: [160, 165]
 
 4. 在虚拟机中测试不熟悉的软件。
 
-5. 体验不同版本的操作系统，如 Linux、Mac。
+5. 体验不同版本的操作系统，如各种 Linux 发行版或 Windows 版本。
 
 ## 用 VMware Workstation 创建虚拟机
 
-我们这一节介绍一下 VM 的大致安装操作。 打开 VM，选择“创建新的虚拟机”
+下面介绍用 VMware Workstation 创建虚拟机的基本步骤。打开软件，选择“创建新的虚拟机”。
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p161-i00.png)
+![VMware Workstation 的“创建新的虚拟机”入口](../images/manual/pdf-p161-i00.png)
 
-上面是标准（典型），下面是自定义，一般情况下我们选择“标准”就可以了。
+“典型”适合大多数场景，“自定义”可精细设置硬件兼容性和设备，按需选择。
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p162-i00.png)
+![选择典型或自定义配置](../images/manual/pdf-p162-i00.png)
 
 这一步是安装操作系统，选择相应的镜像文件即可。
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p162-i01.png)
+![选择客户机操作系统镜像](../images/manual/pdf-p162-i01.png)
 
-为设置用户名和密码（Win 产品密钥可以稍后输入）
+设置用户名和密码（Windows 产品密钥可以稍后输入）。
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p163-i00.png)
+![设置客户机用户名和密码](../images/manual/pdf-p163-i00.png)
 
 为虚拟机命名和设置这个虚拟机的存放位置
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p163-i01.png)
+![设置虚拟机名称与存放位置](../images/manual/pdf-p163-i01.png)
 
-这里是设置虚拟机的硬盘大小，以及文件保存方式，各有优点。
+这里设置虚拟磁盘容量和文件保存方式。拆分为多个文件便于移动，单个文件更便于复制和管理。
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p164-i00.png)
+![设置虚拟磁盘容量与文件保存方式](../images/manual/pdf-p164-i00.png)
 
 创建即将完成
 
-![用 VMware Workstation 创建虚拟机示意](../images/manual/pdf-p164-i01.png)
+![虚拟机配置确认页面](../images/manual/pdf-p164-i01.png)
+
+## 虚拟磁盘、网络与快照
+
+虚拟机把硬盘保存为宿主机上的虚拟磁盘文件，移动或备份这些文件即可迁移虚拟机。常见网络模式包括：NAT 模式下虚拟机共享宿主机 IP 访问外网，外部无法直接访问虚拟机；桥接模式下虚拟机接入同一局域网并获得独立 IP，便于对外提供服务；仅主机模式只允许虚拟机与宿主机通信。
+
+快照会保存虚拟机在某一时刻的磁盘与配置状态，适合在安装软件、更新系统或做风险操作前创建。快照会占用额外磁盘空间，长期保留多个快照可能影响性能，验证结果后应及时删除不需要的快照。
 
 ## VMware Workstation 与 VirtualBox
 
-VirtualBox 的安装过程与 VMware Workstation 大体类似。两者都可按虚拟机软件和客体系统的支持情况配置共享文件夹、拖放、快照等功能。
+VirtualBox 的安装过程与 VMware Workstation 大体类似。两者都支持共享文件夹、拖放和快照等功能，具体可用性取决于宿主机和客户机系统。
 
 需要让两个系统分别在实体硬件上运行时，参见[双系统安装与启动](../software/dual-boot-virtualization.md)。
