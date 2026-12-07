@@ -1,6 +1,6 @@
 ---
 title: "连接故障与 ping 诊断"
-description: 宽带连接错误、ping 分层诊断及原手册中的浏览器内核介绍。
+description: 宽带连接错误、ping 分层诊断及常见浏览器内核介绍。
 doc_id: 01m1zwvt7kee904w3hc30czz8x
 manual_pages: [115, 123]
 owners: [maintenance-team]
@@ -36,7 +36,7 @@ owners: [maintenance-team]
 
     方法：检查网卡是否工作，网络线路是否插好，重新安装网卡驱动程序并确定网卡正常工作；
 
-- 651 由于用户端原因 （拨号软件、网卡驱动、计算机系统、网线等）或运营商部分（局端设备、设备端口），多数情况下由于外部网络断线，或者设备出现了问题导致不通；
+- 651 由于用户端原因 （拨号软件、网卡驱动、计算机系统、网线等）或运营商侧（局端设备、设备端口），多数情况下由于外部网络断线，或者设备出现了问题导致不通；
 
     方法：
 
@@ -66,15 +66,15 @@ owners: [maintenance-team]
 
 ## ping 的介绍及操作
 
-ping 在 Windows 系统下是自带的一个可执行命令，利用它可以检查网络是否连通，并可以很好地帮助我们分析判定网络故障。它使用 ICMP 回显请求和应答来测试连通性。其基本应用格式为：ping 地址，方法为开始 → 运行 → cmd。并且 Ping 不仅是 Windows 下的命令，在 unix 系统和 linux 系统下也有这个命令，下面让我们来一探 ping 的庐山真面目！
+ping 在 Windows 系统下是自带的一个可执行命令，利用它可以检查网络是否连通，并可以很好地帮助我们分析判定网络故障。它使用 ICMP 回显请求和应答来测试连通性。其基本应用格式为：ping 地址，在 Windows 10/11 中可按 Win+R 输入 cmd，或在任务栏搜索框中输入 cmd 后打开。并且 Ping 不仅是 Windows 下的命令，在 unix 系统和 linux 系统下也有这个命令，下面让我们来一探 ping 的庐山真面目！
 
 ### Ping 的概念
 
-Ping（Packet Internet Groper），因特网包探索器，用于测试网络连接量的程序。Ping 是一个 DOS 命令，一般用于检测网络通与不通，也能查看往返时延。
+Ping 的名称源自声呐回波定位，是用于测试网络连通性的命令。Ping 是一个 DOS 命令，一般用于检测网络通与不通，也能查看往返时延。
 
 ### Ping 的工作原理
 
-利用网络上机器 IP 地址的唯一性，给目标 IP 地址发送一个数据包，在要求对方返回一个同样大小的数据包来确定两台网络设备是否连通，往返时延是多少。Ping 指的是端对端连通，通常用来作为可用性检查，但某些病毒木马会强行大量远程执行 ping 命令抢占机器的网络资源，导致系统变慢，网速变慢。
+利用网络上机器 IP 地址的唯一性，给目标 IP 地址发送一个数据包，在要求对方返回一个同样大小的数据包来确定两台网络设备是否连通，往返时延是多少。Ping 指的是端到端连通，通常作为可用性检查，也可用于观察往返时延与丢包情况。
 
 ### Ping 的操作
 
@@ -116,7 +116,7 @@ Ping（Packet Internet Groper），因特网包探索器，用于测试网络连
 
 2. Destination host unreachable
 
-    如果局域网中使用 DHCP 分配 IP 时，而碰巧 DHCP 失效，这是 ping 命令就会产生此错误，因为 DHCP 失效时客户机无法分配到 IP，此时系统只好自设 IP，它往往不同于子网的 IP，于是出现此错误。
+    如果局域网中使用 DHCP 分配 IP 时，而碰巧 DHCP 失效，这时 ping 命令会产生此错误，因为 DHCP 失效时客户机无法分配到 IP，此时系统只好自设 IP，它往往不同于子网的 IP，于是出现此错误。
 
     另外子网掩码设置错误也会出现此错误。
 
@@ -128,20 +128,22 @@ Ping（Packet Internet Groper），因特网包探索器，用于测试网络连
 
 ![旧版 Windows 中简写回环地址的示例](../images/manual/pdf-p121-i01.png)
 
-## 常见浏览器内核（2019 年）
+## 常见浏览器内核
 
 浏览器是我们网络生活中离不开的一个工具，现在就让我们来探一探浏览器的面目吧。
 
 浏览器最重要或者说核心的部分是“Rendering Engine”，可大概译为“解释引擎”，不过我们一般习惯将之称为“浏览器内核”。负责对网页语法的解释（如 HTML、JavaScript）并渲染（显示）网页。所以，通常所谓的浏览器内核也就是浏览器所采用的渲染引擎，渲染引擎决定了浏览器如何显示网页的内容以及页面的格式信息。不同的浏览器内核对网页编写语法的解释也有不同，因此同一网页在不同的内核的浏览器里的渲染（显示）效果也可能不同，这也是网页编写者需要在不同内核的浏览器中测试网页显示效果的原因。
 
-浏览器内核很多，若加上几乎没人用的内核，可能有 10 款甚至更多，不过常见的只有以下 4 种。我们把使用自己研发的内核的常见浏览器称主流浏览器，它们是(按流行程度排序)Google Chrome、Windows Internet Explorer、Mozilla Firefox 和 Apple Safari、Opera 刚刚从主流浏览器变成壳浏览器(壳浏览器指使用别人研发的内核的浏览器)。
+浏览器内核包括 Blink、Gecko、WebKit 等。当前主流浏览器有 Google Chrome、Microsoft Edge、Apple Safari 和 Mozilla Firefox；其中 Chrome 与 Edge 使用 Blink 内核，Safari 使用 WebKit 内核，Firefox 使用 Gecko 内核。Opera、Brave 等浏览器也采用 Blink 内核。
 
-国内常见的浏览器还有搜狗高速浏览器、腾讯 TT、360 安全浏览器、360 极速浏览器、傲游浏览器。这些浏览器的内核几乎一致为 Webkit（极速）和 Trident（普通）两种，所以着重介绍一下这些浏览器内核。
+国内常见的浏览器还有 360 安全浏览器、360 极速浏览器、搜狗高速浏览器、傲游浏览器等，当前多采用 Blink 内核（极速模式），部分保留兼容模式以适配旧版网页。下面介绍几种主要的内核。
 
-Trident（IE 内核）：该内核程序在 1997 年的 IE4 中首次被采用，是微软在 Mosaic 代码的基础之上修改而来的，并沿用到 IE11。Trident 实际上是一款开放的内核，其接口内核设计的相当成熟，因此才有许多采用 IE 内核而非 IE 的浏览器涌现 （如 360 浏览器、Maxthon、The World、TT、Green Browser、Avant Browser 等）。此外，为了方便也有很多人直接简称其为 IE 内核（当然也不排除有部分人是因为不知道内核名称而只好如此说）。
+Trident（IE 内核）：1997 年在 IE4 中首次采用，由微软基于 Mosaic 代码修改而来，沿用到 IE11。该内核曾开放给第三方浏览器使用，360 浏览器、傲游浏览器、TT 等都曾采用。Internet Explorer 已于 2022 年 6 月停止支持，采用 Trident 的网站兼容性需求随之减少。
 
-Webkit（Safari）：苹果公司自己的内核，也是苹果的 Safari 浏览器使用的内核。Webkit 引擎包含 Web Core 排版引擎及 Java Script Core 解析引擎，均是从 KDE 的 KHTML 及 KJS 引擎衍生而来，它们都是自由软件，在 GPL 条约下授权，同时支持 BSD 系统的开发。所以 Webkit 也是自由软件，同时开放源代码。在安全方面不受 IE、Firefox 的制约，所以 Safari 浏览器在国内还是很安全的。
+WebKit（Safari）：由苹果公司在 KDE 的 KHTML、KJS 引擎基础上发展而来，包含 WebCore 排版引擎与 JavaScriptCore 脚本引擎，以开源方式发布。Safari 与 iOS 上的浏览器均使用该内核。
 
-Blink（Chrome）：由 Google 和 Opera Software 开发的浏览器排版引擎，自 2013 年 4 月发布，现在 Chrome 的内核是 Blink。Blink 其实是 webkit 的分支，如今大部分国产浏览器最新版都采用 Blink 内核（极速）。
+Gecko（Firefox）：由 Mozilla 基金会开发的开源排版引擎，用于 Firefox 及其衍生浏览器。
+
+Blink（Chrome / Edge）：由 Google 从 WebKit 分叉而来，2013 年随 Chrome 发布，由 Google 与 Opera Software 共同开发。当前 Chrome、Edge、Opera 以及多数国产浏览器的极速模式均采用 Blink 内核。
 
 家庭网络的 IP 分配与接线问题见[家庭网络与路由器排障](network-repair-router.md)。
