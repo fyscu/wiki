@@ -18,59 +18,59 @@ tags:
 
 系统的安装包常称为镜像。`.iso` 是光盘映像格式，其中可能含有 `.wim` 或 `.esd` 形式的 Windows 安装映像。旧版 Ghost 工具使用 `.gho`。
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p144-i00.png)
+![Windows 安装镜像格式说明](../images/manual/pdf-p144-i00.png)
 
 根据镜像格式，可以选择原版安装、映像部署或 Ghost 还原。原版安装可在系统里打开 `setup.exe`，也可用安装 U 盘启动。在系统内运行安装程序时，先检查“更改要保留的内容”能否保留文件与应用。
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p144-i01.png)
+![在系统内运行安装程序](../images/manual/pdf-p144-i01.png)
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p145-i00.png)
+![安装程序的语言与输入法选择](../images/manual/pdf-p145-i00.png)
 
 再开机要选择从启动盘启动（有的可以直接开机按 F12 选择，有的需要在 bios 里更改第一启动硬件再重启）。
 
 启动之后会出现这样的画面（以 win10 为例，win7、8 相似），
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p145-i01.png)
+![从安装 U 盘启动后的界面](../images/manual/pdf-p145-i01.png)
 
 之后进入安装页面，开始选择语言和输入法等
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p146-i00.png)
+![选择安装语言与键盘布局](../images/manual/pdf-p146-i00.png)
 
 点击现在安装
 
 选择要安装的操作系统版本，核对所选版本与已有许可证一致。
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p147-i00.png)
+![选择要安装的 Windows 版本](../images/manual/pdf-p147-i00.png)
 
 确认所需资料已备份，并明确需要全新安装时，选择“自定义安装”。
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p147-i01.png)
+![选择自定义安装](../images/manual/pdf-p147-i01.png)
 
 如果目标硬盘是空白盘，可选中未分配空间后继续，安装程序会建立所需分区。如果硬盘已有资料，先按容量与型号核对目标盘和目标分区。
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p148-i00.png)
+![选择目标硬盘与分区](../images/manual/pdf-p148-i00.png)
 
 分区完成
 
 开始安装系统
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p149-i00.png)
+![Windows 文件复制与安装进度](../images/manual/pdf-p149-i00.png)
 
 经过几次重启
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p149-i01.png)
+![安装过程中的自动重启](../images/manual/pdf-p149-i01.png)
 
 开始设置基本信息：选择地区、输入法、账户设置等等，一直下一步就好。
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p150-i00.png)
+![首次启动的地区与账户设置](../images/manual/pdf-p150-i00.png)
 
 “嗨，别来无恙啊！”稍等一会，就可以进入系统了
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p150-i01.png)
+![首次进入桌面的欢迎界面](../images/manual/pdf-p150-i01.png)
 
 安装成功！
 
-![使用 Windows 安装介质示意](../images/manual/pdf-p151-i00.jpg)
+![安装完成后的桌面](../images/manual/pdf-p151-i00.jpg)
 
 PS：
 
@@ -90,23 +90,23 @@ PS：
 
 一般情况下我们遇到的电脑都选择 windows8pe，进入之后大概是这个页面
 
-![WinPE 与映像部署示意](../images/manual/pdf-p152-i00.jpg)
+![WinPE 桌面环境](../images/manual/pdf-p152-i00.jpg)
 
 在不用对分区做调整的情况下，我们直接选择打开 WinNT setup（图中为从上往下数第 4 个）得到如下界面：
 
-![WinPE 与映像部署示意](../images/manual/pdf-p153-i00.png)
+![WinNTSetup 主界面](../images/manual/pdf-p153-i00.png)
 
 选择右边 win Vista/7/8/10
 
 在解压后的镜像文件或者用虚拟光驱加载好的文件里选择 sources 文件夹中的 Install.wim，在右边三个全为勾（或者为绿或黄）的情况下，选择好引导驱动器和安装磁盘的位置，点击开始安装，完成后选择从系统安装到的硬盘重启（若之前修改过硬盘启动顺序的记得修改回来），后面步骤与原版安装相似。
 
-![WinPE 与映像部署示意](../images/manual/pdf-p154-i00.png)
+![在 WinNTSetup 中选择安装映像与引导位置](../images/manual/pdf-p154-i00.png)
 
 PS：
 
 **1.** Win XP、2000 系统在安装时可以使用 WinNT setup 安装器，也可以用手动 ghost 的方法，在这里就不介绍手动 ghost 了，希望大家自己了解。
 
-**2.** 除了我们飞扬自己做的 PE、it 天空、微 PE、U 深度的之外，其他的老毛桃之类的 pe 一般嵌有广告，不建议使用。
+**2.** 第三方 PE 工具可能捆绑软件或附带推广组件，建议优先使用微软官方安装介质，或来源可信、公开透明的 PE 工具；下载后先做安全扫描。
 
 **3.** wim 安装器不止 WinNT setup 这一种，还有许多其他的，大家可以自行了解。
 
@@ -116,19 +116,19 @@ PS：
 
 下面两图左为 MBR，右为 GPT（图中标作 GUID）。
 
-![启动方式与分区形式示意](../images/manual/pdf-p154-i01.png)
+![MBR 磁盘分区结构示意](../images/manual/pdf-p154-i01.png)
 
-![启动方式与分区形式示意](../images/manual/pdf-p154-i02.png)
+![GPT 磁盘分区结构示意](../images/manual/pdf-p154-i02.png)
 
 安装时，固件启动模式和硬盘分区形式应当对应。传统 BIOS 兼容模式配合 MBR，UEFI 模式配合 GPT（旧工具有时显示为 GUID）。
 
-其次我们在第三章有讲到过 MBR 引导启动的硬盘分区表类型为 MBR 类型，而 UEFI 引导启动的硬盘分区表类型为 GUID 分区表，所以如果我们要使用 MBR/UEFI 引导启动，需要保证硬盘分区表类型为 MBR/GUID 类型，具体的设置方式可以用多个软件完成，下面以 DG 为例：
+分区表与启动模式的对应关系参见[磁盘物理结构与分区表](../handbook/disk-structure.md)。传统 BIOS 兼容模式配合 MBR 分区表，UEFI 模式配合 GPT 分区表；两套方案保持一致即可正常安装和启动。具体的设置方式可以用多个软件完成，下面以 DG 为例：
 
-![启动方式与分区形式示意](../images/manual/pdf-p155-i00.jpg)
+![磁盘工具中查看分区表类型](../images/manual/pdf-p155-i00.jpg)
 
 使用传统 BIOS 与 MBR 时，活动分区用于存放引导文件。使用 UEFI 与 GPT 时，EFI 系统分区（ESP）存放引导文件。Windows 安装程序会为目标硬盘创建所需分区。
 
-![启动方式与分区形式示意](../images/manual/pdf-p156-i00.png)
+![GPT 磁盘的 ESP 与 MSR 分区](../images/manual/pdf-p156-i00.png)
 
 如图选择 EFI System Partition 即为 ESP 分区，Microsoft reserved partition 即为 MSR 分区。
 
@@ -138,17 +138,17 @@ PS：
 
 现在越来越多的人会选择给自己的电脑加上固态硬盘，这就涉及到了系统和资料搬迁的问题，下面介绍一个简单的系统搬迁工具——傲梅分区助手。具体做法如下：
 
-![迁移系统到 SSD示意](../images/manual/pdf-p157-i00.jpg)
+![傲梅分区助手主界面](../images/manual/pdf-p157-i00.jpg)
 
 打开分区助手，选择“迁移系统到 SSD/HDD”，接下来选择目标盘。
 
-![迁移系统到 SSD示意](../images/manual/pdf-p157-i01.jpg)
+![选择迁移系统到 SSD/HDD](../images/manual/pdf-p157-i01.jpg)
 
-![迁移系统到 SSD示意](../images/manual/pdf-p158-i00.jpg)
+![选择系统迁移的目标磁盘](../images/manual/pdf-p158-i00.jpg)
 
 最后点击提交，电脑会自动重启，等待进度条读完后就成功了。
 
-![迁移系统到 SSD示意](../images/manual/pdf-p158-i01.jpg)
+![系统迁移进度与完成提示](../images/manual/pdf-p158-i01.jpg)
 
 PS：
 
