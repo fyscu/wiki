@@ -8,12 +8,28 @@
   --fy-brand-tint: rgba(138, 32, 37, 0.09);
 }
 
-[data-md-color-scheme="slate"] {
+/* 功能性交互色（链接、目录、侧栏活动态）归入品牌红，替换 Material 默认靛蓝。
+   --md-typeset-a-color 为链接静止色，--md-accent-fg-color 为悬停/活动色，
+   两者取 --fy-brand-ink / --fy-brand-ink-hover 同款，保证悬停有可见反馈。
+   note/warning/danger 等提示框为语义色，保留 Material 默认。 */
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #8a2025;
+  --md-accent-fg-color: #6f181d;
+  --md-accent-fg-color--transparent: rgba(138, 32, 37, 0.08);
+}
+
+/* slate 下 palette.css 以 scheme+primary 双属性选择器覆写链接色（0,2,0），
+   这里用同等特异性的属性存在选择器压回（本文件在主题样式之后加载）。 */
+[data-md-color-scheme="slate"][data-md-color-primary] {
   --fy-brand-ink: #d0737a;
   --fy-brand-ink-hover: #e8aab0;
   --fy-brand-fill: #9c252b;
   --fy-brand-fill-hover: #b2353c;
   --fy-brand-tint: rgba(208, 115, 122, 0.14);
+
+  --md-typeset-a-color: #d0737a;
+  --md-accent-fg-color: #e8aab0;
+  --md-accent-fg-color--transparent: rgba(208, 115, 122, 0.14);
 }
 
 [data-md-color-scheme="slate"] .md-typeset img {
