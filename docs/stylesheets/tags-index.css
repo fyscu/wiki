@@ -1,0 +1,182 @@
+/* 标签索引:字母分组 + Windows 开始菜单式字母导航 */
+
+.md-typeset .fy-tag-root {
+  position: relative;
+}
+
+/* 字母分组 */
+.md-typeset .fy-tag-group {
+  scroll-margin-top: 4.2rem;
+}
+
+.md-typeset .fy-letter-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.6em;
+  cursor: pointer;
+}
+
+.md-typeset .fy-letter-heading:hover {
+  color: var(--fy-brand-ink);
+}
+
+.md-typeset .fy-letter-count {
+  font-size: 0.62rem;
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
+  background: var(--md-default-fg-color--lightest);
+  border-radius: 0.6rem;
+  padding: 0.05rem 0.45rem;
+}
+
+.md-typeset .fy-tag-group h3 {
+  margin-top: 1.2em;
+}
+
+/* 到达目标分组时的闪烁提示 */
+.md-typeset .fy-tag-group.fy-tag-flash {
+  animation: fy-tag-flash 1.4s ease;
+}
+
+@keyframes fy-tag-flash {
+  0% { background: var(--fy-brand-tint); }
+  100% { background: transparent; }
+}
+
+/* 右侧字母条 */
+.md-typeset .fy-tag-railwrap {
+  position: absolute;
+  top: 0;
+  right: 0.15rem;
+  height: 100%;
+  pointer-events: none;
+}
+
+.md-typeset .fy-tag-rail {
+  position: sticky;
+  top: 4.6rem;
+  display: grid;
+  gap: 1px;
+  padding: 0.3rem 0.1rem;
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  pointer-events: auto;
+}
+
+.md-typeset .fy-tag-rail__btn {
+  font-size: 0.6rem;
+  line-height: 1;
+  font-family: var(--md-text-font, sans-serif);
+  color: var(--md-default-fg-color--light);
+  background: transparent;
+  border: 0;
+  border-radius: 0.2rem;
+  padding: 0.22rem 0.34rem;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.md-typeset .fy-tag-rail__btn:hover {
+  color: var(--fy-brand-ink-hover);
+  background: var(--fy-brand-tint);
+}
+
+/* ≥60em 时右侧目录栏已显示字母列表,隐藏字母条避免两列字母并排 */
+@media screen and (min-width: 60em) {
+  .md-typeset .fy-tag-railwrap {
+    display: none;
+  }
+}
+
+/* 全字母选择 overlay */
+.md-typeset .fy-tag-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.36);
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+/* display:flex 会覆盖 hidden 的 UA 样式,必须显式关掉 */
+.md-typeset .fy-tag-overlay[hidden] {
+  display: none;
+}
+
+.md-typeset .fy-tag-overlay--open {
+  opacity: 1;
+}
+
+.md-typeset .fy-tag-overlay__panel {
+  padding: 1rem;
+}
+
+.md-typeset .fy-tag-overlay__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 3.2rem);
+  gap: 0.4rem;
+  padding: 1rem;
+  border-radius: 0.6rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.3);
+  transform: scale(0.9) translateY(0.6rem);
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.3, 1.1);
+}
+
+.md-typeset .fy-tag-overlay--open .fy-tag-overlay__grid {
+  transform: scale(1) translateY(0);
+}
+
+.md-typeset .fy-tag-overlay__btn {
+  height: 3.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-fg-color--lightest);
+  border: 0;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.md-typeset .fy-tag-overlay__btn:hover {
+  color: var(--fy-brand-ink-hover);
+  background: var(--fy-brand-tint);
+}
+
+.md-typeset .fy-tag-overlay__btn:disabled {
+  opacity: 0.28;
+  cursor: default;
+  background: transparent;
+}
+
+@media screen and (max-width: 480px) {
+  .md-typeset .fy-tag-overlay__panel {
+    padding: 0.5rem;
+  }
+
+  .md-typeset .fy-tag-overlay__grid {
+    grid-template-columns: repeat(5, 2.6rem);
+    gap: 0.3rem;
+    padding: 0.8rem;
+  }
+
+  .md-typeset .fy-tag-overlay__btn {
+    height: 2.6rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .fy-tag-overlay,
+  .md-typeset .fy-tag-overlay__grid,
+  .md-typeset .fy-tag-group.fy-tag-flash {
+    transition: none;
+    animation: none;
+  }
+}

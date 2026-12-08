@@ -45,6 +45,10 @@ plugins:
   - search:
       lang: [zh, en]
   - glightbox
+  - tags
+
+hooks:
+  - scripts/hooks.py
 
 markdown_extensions:
   - admonition
@@ -71,9 +75,11 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
   - stylesheets/reading-path.css
+  - stylesheets/tags-index.css
 
 extra_javascript:
   - javascripts/reading-path.js
+  - javascripts/tags-index.js
 
 validation:
   links:
@@ -131,6 +137,7 @@ nav:
       - 开始阅读: index.md
       - 参与贡献: contribute.md
       - 文档内容约定: intro/content.md
+      - 标签索引: tags.md
       - 进入论坛: &bbs_url !ENV [BBS_URL, "https://forum.feiyang.ac.cn"]
 
 extra:

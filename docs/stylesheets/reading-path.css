@@ -3,7 +3,6 @@ html.fy-path-mode .md-footer__inner {
   display: none;
 }
 
-/* 顶栏「新手入门」入口：Material filled button，品牌红底白字 */
 .fy-header-path {
   display: inline-flex;
   align-items: center;
@@ -31,13 +30,11 @@ html.fy-path-mode .md-footer__inner {
   outline-offset: 0.1rem;
 }
 
-/* 已在路径总览页或阅读模式中时按钮多余，隐藏 */
 html.fy-path-home .fy-header-path,
 html.fy-path-mode .fy-header-path {
   display: none;
 }
 
-/* 窄屏顶栏拥挤，收起按钮 */
 @media screen and (max-width: 59.9375em) {
   .fy-header-path {
     display: none;

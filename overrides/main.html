@@ -24,6 +24,9 @@
 
 {% block content %}
   {{ super() | replace('href="https://forum.feiyang.ac.cn"', 'href="' ~ (config.extra.bbs_url | e) ~ '"') }}
+  {% if page.meta and page.meta.updated %}
+    <aside class="fy-page-updated">最后更新于 {{ page.meta.updated }}</aside>
+  {% endif %}
   {% if config.extra.discourse_url and page and not page.is_homepage and page.file.src_uri != 'index.md' %}
     <div id="discourse-comments"></div>
     <script>

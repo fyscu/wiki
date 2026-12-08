@@ -57,7 +57,6 @@
   box-shadow: 0 0 0 0.2rem var(--fy-brand-tint);
 }
 
-/* 提示框内的链接也走品牌红，避免红框里出现靛蓝 */
 .md-typeset .admonition.tip a {
   color: var(--fy-brand-ink);
   text-decoration: underline;
@@ -68,4 +67,13 @@
 .md-typeset .admonition.tip a:focus,
 .md-typeset .admonition.tip a:hover {
   color: var(--fy-brand-ink-hover);
+}
+
+/* 文章页「最后更新于」 */
+.md-typeset .fy-page-updated {
+  margin-top: 1.8em;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  font-size: 0.64rem;
+  color: var(--md-default-fg-color--light);
 }
