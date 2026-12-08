@@ -1,8 +1,71 @@
 :root {
   --md-text-font: "Inter", "PingFang SC", "Microsoft YaHei UI", sans-serif;
+
+  --fy-brand-ink: #8a2025;
+  --fy-brand-ink-hover: #6f181d;
+  --fy-brand-fill: #8a2025;
+  --fy-brand-fill-hover: #6f181d;
+  --fy-brand-tint: rgba(138, 32, 37, 0.09);
+}
+
+[data-md-color-scheme="slate"] {
+  --fy-brand-ink: #d0737a;
+  --fy-brand-ink-hover: #e8aab0;
+  --fy-brand-fill: #9c252b;
+  --fy-brand-fill-hover: #b2353c;
+  --fy-brand-tint: rgba(208, 115, 122, 0.14);
 }
 
 [data-md-color-scheme="slate"] .md-typeset img {
   background-color: #e5e7eb;
   border-radius: 0.3rem;
+}
+
+.md-typeset__table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.md-typeset__table > table {
+  margin-bottom: 0;
+}
+
+.md-typeset {
+  overflow-wrap: break-word;
+}
+
+.md-typeset .admonition.tip {
+  border-color: var(--fy-brand-ink);
+}
+
+.md-typeset .tip > .admonition-title {
+  background-color: var(--fy-brand-tint);
+}
+
+.md-typeset .tip > .admonition-title::before {
+  background-color: var(--fy-brand-ink);
+}
+
+.md-typeset .tip > .admonition-title::after {
+  color: var(--fy-brand-ink);
+}
+
+.md-typeset .admonition.tip:focus-within {
+  box-shadow: 0 0 0 0.2rem var(--fy-brand-tint);
+}
+
+/* 提示框内的链接也走品牌红，避免红框里出现靛蓝 */
+.md-typeset .admonition.tip a {
+  color: var(--fy-brand-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 0.05rem;
+  text-underline-offset: 0.15em;
+}
+
+.md-typeset .admonition.tip a:focus,
+.md-typeset .admonition.tip a:hover {
+  color: var(--fy-brand-ink-hover);
 }

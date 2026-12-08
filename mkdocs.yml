@@ -70,6 +70,10 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/reading-path.css
+
+extra_javascript:
+  - javascripts/reading-path.js
 
 validation:
   links:

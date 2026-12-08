@@ -1,0 +1,470 @@
+html.fy-path-mode .md-tabs,
+html.fy-path-mode .md-footer__inner {
+  display: none;
+}
+
+/* 顶栏「新手入门」入口：Material filled button，品牌红底白字 */
+.fy-header-path {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  flex-shrink: 0;
+  margin-left: 0.7rem;
+  padding: 0.28rem 0.7rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+  background: #9c252b;
+  border-radius: 0.25rem;
+  white-space: nowrap;
+  transition: background-color 0.25s;
+}
+
+.fy-header-path:hover {
+  color: #fff;
+  background: #b2353c;
+}
+
+.fy-header-path:focus-visible {
+  outline: 0.1rem solid #d0737a;
+  outline-offset: 0.1rem;
+}
+
+/* 已在路径总览页或阅读模式中时按钮多余，隐藏 */
+html.fy-path-home .fy-header-path,
+html.fy-path-mode .fy-header-path {
+  display: none;
+}
+
+/* 窄屏顶栏拥挤，收起按钮 */
+@media screen and (max-width: 59.9375em) {
+  .fy-header-path {
+    display: none;
+  }
+}
+
+html.fy-path-home .md-sidebar--primary {
+  display: none;
+}
+
+html.fy-path-mode .md-sidebar--primary .md-sidebar__inner {
+  padding: 0 !important;
+}
+
+@media screen and (min-width: 76.25em) {
+  html.fy-path-mode .md-sidebar--primary {
+    width: 17rem;
+  }
+}
+
+.fy-path-bar {
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+  background: var(--md-default-bg-color);
+}
+
+.fy-path-bar__inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.fy-path-bar__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.fy-path-bar__eyebrow,
+.fy-path-nav__eyebrow {
+  font-size: 0.55rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--md-default-fg-color--light);
+}
+
+.fy-path-bar__stage {
+  overflow: hidden;
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fy-path-bar__progress {
+  flex: 1;
+  height: 0.18rem;
+  overflow: hidden;
+  background: var(--md-default-fg-color--lightest);
+  border-radius: 999px;
+}
+
+.fy-path-bar__progress span,
+.fy-path-nav__progress span {
+  display: block;
+  height: 100%;
+  background: var(--md-accent-fg-color);
+  border-radius: inherit;
+}
+
+.fy-path-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: none;
+}
+
+.fy-path-bar__count,
+.fy-path-nav__count {
+  font-size: 0.62rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--md-default-fg-color--light);
+  white-space: nowrap;
+}
+
+.fy-path-bar__exit {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.62rem;
+  color: var(--md-accent-fg-color);
+  text-decoration: none;
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0.25rem;
+}
+
+.fy-path-bar__exit:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+/* 侧栏收起 */
+.fy-path-bar__toggle {
+  padding: 0.25rem 0.5rem;
+  font: inherit;
+  font-size: 0.62rem;
+  color: var(--md-default-fg-color);
+  white-space: nowrap;
+  cursor: pointer;
+  background: none;
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0.25rem;
+}
+
+.fy-path-bar__toggle:hover {
+  color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+}
+
+html.fy-path-collapsed .md-sidebar--primary {
+  display: none;
+}
+
+@media screen and (max-width: 76.234375em) {
+  .fy-path-bar__toggle {
+    display: none;
+  }
+}
+
+/* 路径侧栏 */
+.fy-path-nav {
+  padding: 0.2rem 0.4rem 2rem;
+  font-size: 0.66rem;
+}
+
+.fy-path-nav__header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 0.2rem 0.35rem 0.8rem;
+  background: var(--md-default-bg-color);
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.fy-path-nav__header::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.5rem;
+  left: 0;
+  height: 0.5rem;
+  pointer-events: none;
+  content: "";
+  background: linear-gradient(var(--md-default-bg-color), transparent);
+}
+
+.fy-path-nav__title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+
+.fy-path-nav__title {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.fy-path-nav__progress {
+  height: 0.15rem;
+  margin: 0.55rem 0 0.5rem;
+  overflow: hidden;
+  background: var(--md-default-fg-color--lightest);
+  border-radius: 999px;
+}
+
+.fy-path-nav__stages,
+.fy-path-stage__items {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.fy-path-stage {
+  margin-top: 0.8rem;
+}
+
+.fy-path-stage__title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.25rem 0.35rem;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--md-default-fg-color--light);
+}
+
+.fy-path-stage.is-current .fy-path-stage__title {
+  color: var(--md-accent-fg-color);
+}
+
+.fy-path-stage__num {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+.fy-path-stage__items {
+  margin-top: 0.15rem;
+}
+
+.fy-path-link {
+  display: flex;
+  gap: 0.45rem;
+  align-items: flex-start;
+  padding: 0.32rem 0.4rem;
+  line-height: 1.35;
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+  border-left: 0.12rem solid transparent;
+  border-radius: 0.2rem;
+}
+
+.fy-path-link:hover {
+  background: var(--md-default-fg-color--lightest);
+}
+
+.fy-path-link.is-current {
+  font-weight: 500;
+  background: var(--md-default-fg-color--lightest);
+  border-left-color: var(--md-accent-fg-color);
+}
+
+.fy-path-link__num {
+  flex: none;
+  width: 1.25rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--md-default-fg-color--light);
+}
+
+.fy-path-link.is-current .fy-path-link__num {
+  color: var(--md-accent-fg-color);
+}
+
+.fy-path-link__title {
+  min-width: 0;
+}
+
+/* 正文位置与翻页 */
+.fy-path-context {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  font-size: 0.62rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.fy-path-context a {
+  color: inherit;
+}
+
+.fy-path-context strong {
+  font-weight: 500;
+  color: var(--md-accent-fg-color);
+}
+
+.fy-path-context__sep {
+  opacity: 0.55;
+}
+
+.fy-path-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+  margin: 2.5rem 0 1rem;
+}
+
+.fy-path-pager__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.8rem 1rem;
+  color: inherit;
+  text-decoration: none;
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.fy-path-pager__item:hover {
+  background: var(--md-default-fg-color--lightest);
+  border-color: var(--md-accent-fg-color);
+}
+
+.fy-path-pager__item--next {
+  text-align: right;
+}
+
+.fy-path-pager__label {
+  font-size: 0.6rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.fy-path-pager__title {
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.fy-path-pager__stage {
+  font-size: 0.6rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 滚动进度 */
+.fy-path-scroll {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 10;
+  height: 0.1rem;
+  pointer-events: none;
+}
+
+.fy-path-scroll span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--md-accent-fg-color);
+}
+
+/* 阅读路径总览页 */
+.fy-path-hero {
+  padding: 1.1rem 1.2rem;
+  margin: 0 0 1.6rem;
+  background: var(--fy-brand-tint);
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-left: 0.15rem solid var(--fy-brand-ink);
+  border-radius: 0.5rem;
+}
+
+.fy-path-hero__kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.55rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--fy-brand-ink);
+}
+
+.fy-path-hero__lead {
+  margin: 0 0 0.8rem;
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.fy-path-hero__meta {
+  margin: 0.6rem 0 0;
+  font-size: 0.6rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.fy-path-hero .md-button {
+  margin: 0 0.4rem 0.4rem 0;
+}
+
+/* hero 内正文链接用品牌红，避免默认靛蓝在深色卡片上偏暗 */
+.fy-path-hero a:not(.md-button) {
+  color: var(--fy-brand-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 0.05rem;
+  text-underline-offset: 0.15em;
+}
+
+.fy-path-hero a:not(.md-button):hover {
+  color: var(--fy-brand-ink-hover);
+}
+
+.fy-path-hero .md-button--primary,
+.fy-path-hero .md-button--primary:focus,
+.fy-path-hero .md-button--primary:hover {
+  color: #fff;
+  background-color: var(--fy-brand-fill);
+  border-color: var(--fy-brand-fill);
+}
+
+.fy-path-hero .md-button--primary:focus,
+.fy-path-hero .md-button--primary:hover {
+  background-color: var(--fy-brand-fill-hover);
+  border-color: var(--fy-brand-fill-hover);
+}
+
+.md-typeset h2.fy-stage-heading {
+  padding-top: 0.9rem;
+  margin-top: 1.8rem;
+  border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset h2.fy-stage-heading:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.fy-path-link:focus-visible,
+.fy-path-pager__item:focus-visible,
+.fy-path-bar__exit:focus-visible {
+  outline: 0.1rem solid var(--md-accent-fg-color);
+  outline-offset: 0.1rem;
+}
+
+@media screen and (max-width: 44em) {
+  .fy-path-bar__stage,
+  .fy-path-bar__progress {
+    display: none;
+  }
+
+  .fy-path-bar__inner {
+    gap: 0.5rem;
+  }
+
+  .fy-path-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .fy-path-pager__item--next {
+    text-align: left;
+  }
+}

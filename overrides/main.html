@@ -1,5 +1,27 @@
 {% extends "base.html" %}
 
+{% block extrahead %}
+  {{ super() }}
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var mode = params.get("path");
+        if (mode === "1") window.sessionStorage.setItem("fy-path-mode", "1");
+        if (mode === "0") window.sessionStorage.removeItem("fy-path-mode");
+        var isPathHome = /\/reading-path\/?$/.test(window.location.pathname);
+        if (isPathHome) document.documentElement.classList.add("fy-path-home");
+        if (!isPathHome && window.sessionStorage.getItem("fy-path-mode") === "1") {
+          document.documentElement.classList.add("fy-path-mode");
+          if (window.localStorage.getItem("fy-path-nav") === "0") {
+            document.documentElement.classList.add("fy-path-collapsed");
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+{% endblock %}
+
 {% block content %}
   {{ super() | replace('href="https://forum.feiyang.ac.cn"', 'href="' ~ (config.extra.bbs_url | e) ~ '"') }}
   {% if config.extra.discourse_url and page and not page.is_homepage and page.file.src_uri != 'index.md' %}
