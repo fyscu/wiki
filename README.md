@@ -17,7 +17,7 @@
 | 硬件与维修 | 故障速查、日常保养与故障处理、硬件与存储、启动与引导、拆装与检测 |
 | 网络与连接 | 校园网接入与排障、IP、DNS 与 DHCP、家庭路由器排障、ping 诊断 |
 | 数字生活与效率 | 操作系统、系统安装与迁移、双系统、日常维护与快捷键、压缩归档、软件安装与卸载 |
-| 开发与折腾 | 虚拟机、Windows 注册表、.NET 与 Visual Studio |
+| 开发与折腾 | 虚拟机、Windows 注册表、.NET 与 Visual Studio、骁龙平板运行 Windows |
 
 栏目归属与文章顺序由 [mkdocs.yml](mkdocs.yml) 的 `nav` 定义；文章与《维修手册》原章节的对应关系见[维修手册导览](docs/handbook/manual-guide.md)。
 

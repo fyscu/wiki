@@ -15,6 +15,7 @@ log = logging.getLogger("mkdocs.hooks.tags-pinyin")
 
 # 标签 → 全拼小写排序键
 TAG_PINYIN = {
+    "ARM": "arm",
     "BIOS": "bios",
     "Boot Camp": "bootcamp",
     "CPU": "cpu",

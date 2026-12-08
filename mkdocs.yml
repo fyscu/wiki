@@ -132,6 +132,7 @@ nav:
       - 创建和使用虚拟机: development/virtual-machines.md
       - .NET 与 Visual Studio: development/dotnet-and-visual-studio.md
       - Windows 注册表与 .reg 文件: development/windows-registry.md
+      - 在小米平板 6S Pro 上运行 Windows: development/xiaomi-pad-windows-arm.md
   - 共建与论坛:
       - 关于飞扬 Wiki 与论坛: intro/about.md
       - 开始阅读: index.md

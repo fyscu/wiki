@@ -84,5 +84,6 @@ updated: 2026-12-08
 34. [关于飞扬 Wiki 与论坛](intro/about.md) — 项目定位与交流渠道
 35. [文档内容约定](intro/content.md) — 写作与维护约定
 36. [参与贡献](contribute.md) — 如何补充和修正内容
+37. [在小米平板 6S Pro 上运行 Windows](development/xiaomi-pad-windows-arm.md) — 骁龙平板装 Win11 ARM64 的驱动与体验
 
 有具体问题时，可到[飞扬论坛](https://forum.feiyang.ac.cn)补充设备型号、错误信息和已经尝试的步骤。
