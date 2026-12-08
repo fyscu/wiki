@@ -7,7 +7,7 @@ owners: [maintenance-team]
 tags:
   - 注册表
   - Windows
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Windows 注册表与 .reg 文件
@@ -22,9 +22,9 @@ updated: 2026-12-07
 
 打开方式：选择“开始” → “运行”菜单（也可以按 Win + R 快捷键），在运行窗口中输入 regedit，单击“确定”按钮，即可打开注册表编辑器。
 
-![注册表编辑器示意](../images/manual/pdf-p124-i00.png)
+![在运行对话框中输入 regedit](../images/manual/pdf-p124-i00.png)
 
-![注册表编辑器示意](../images/manual/pdf-p124-i01.png)
+![注册表编辑器主窗口，左侧为五个根键](../images/manual/pdf-p124-i01.png)
 
 ### 键和值
 
@@ -66,7 +66,7 @@ HKEY_CURRENT_CONFIG 根键保存当前硬件配置文件的信息，它指向 `H
 
 方法：打开注册表编辑器，选择“文件” → “导出”菜单，打开“导出注册表文件”对话框，然后执行下图所示操作，然后点击“保存”。
 
-![导出注册表示意](../images/manual/pdf-p126-i00.png)
+![导出注册表文件对话框：选择保存目录并输入文件名](../images/manual/pdf-p126-i00.png)
 
 #### 导入注册表
 
@@ -74,17 +74,17 @@ HKEY_CURRENT_CONFIG 根键保存当前硬件配置文件的信息，它指向 `H
 
 方法：打开注册表编辑器，选择“文件” → “导入”菜单，打开“导入注册表文件”对话框，然后执行下图所示操作。
 
-![导入注册表示意](../images/manual/pdf-p127-i00.png)
+![在导入注册表文件对话框中选中备份的 .reg 文件](../images/manual/pdf-p127-i00.png)
 
 也可以按提示双击导入可信的注册表文件，或使用命令行导入。导入会合并配置，修改后新建的值需要另行移除。
 
-**1.** 在“运行”对话框可以打开 `regedit`，按提示选择并导入要恢复的文件。
+**1.** 在“运行”对话框输入 `regedit` 打开编辑器按提示导入；也可以在命令中直接带上备份文件路径（如 `regedit C:\regbak.reg`），打开编辑器的同时完成导入。
 
-![导入注册表示意](../images/manual/pdf-p127-i01.png)
+![在运行对话框输入 regedit 加备份路径直接导入](../images/manual/pdf-p127-i01.png)
 
-**2.** 使用命令行时，可在“运行”对话框输入 `cmd`，再执行 `reg import "C:\regbak.reg"`。
+**2.** 使用命令行时，可在“运行”对话框输入 `cmd`，再执行 `reg import "C:\regbak.reg"`；执行 `regedit C:\regbak.reg` 也可以完成同样的导入。
 
-![导入注册表示意](../images/manual/pdf-p128-i00.png)
+![在命令提示符中执行 regedit 加载备份文件](../images/manual/pdf-p128-i00.png)
 
 ## REG 文件编写
 

@@ -11,7 +11,7 @@ tags:
   - GPT
   - 休眠
   - 启动
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 电源状态、UEFI 与 MBR/GPT 引导
@@ -110,4 +110,4 @@ UEFI 引导 Windows 系统时，是通过一个 FAT 格式分区下的 bootmgfw.
 
 可见，UEFI+GPT 模式引导 Windows 系统时，无需 MBR 主引导记录或活动分区，只需一个存放引导文件的 FAT32 格式分区（即 EFI 系统分区），该分区也可以位于 U 盘等外接设备上。
 
-在 Windows XP 至 Windows 10 的这些旧版本中，引导和读取 GPT 磁盘的支持因版本而异。一般地，GPT 磁盘多与 64 位 Windows 系统组合搭配。
+Windows 对 GPT 的支持因版本而异：64 位 Windows Vista 及以后的系统可以通过 UEFI 从 GPT 磁盘引导，也支持把 GPT 盘用作数据盘；更早的 Windows XP 时代系统一般只能在 UEFI 平台上把 GPT 盘当数据盘使用。现代电脑的默认组合是 **UEFI + GPT**。
