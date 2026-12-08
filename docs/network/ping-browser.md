@@ -109,7 +109,7 @@ Ping 的名称源自声呐回波定位，是用于测试网络连通性的命令
 
 在检查网络连通的过程中可能出现一些错误，这些错误总的来说有两种最常见。
 
-1. Request timed out
+1. **Request timed out**
 
     ![请求超时的示例](../images/manual/pdf-p120-i01.png)
 
@@ -119,7 +119,7 @@ Ping 的名称源自声呐回波定位，是用于测试网络连通性的命令
 
     网关设置错误主要是网关地址设置不正确或网关没能帮你转发数据，还有可能是远程网关失效。
 
-2. Destination host unreachable
+2. **Destination host unreachable**
 
     如果局域网中使用 DHCP 分配 IP 时，而碰巧 DHCP 失效，这时 ping 命令会产生此错误，因为 DHCP 失效时客户机无法分配到 IP，此时系统只好自设 IP，它往往不同于子网的 IP，于是出现此错误。
 
@@ -139,7 +139,7 @@ Ping 的名称源自声呐回波定位，是用于测试网络连通性的命令
 
 浏览器最重要或者说核心的部分是“Rendering Engine”，可大概译为“解释引擎”，不过我们一般习惯将之称为“浏览器内核”。负责对网页语法的解释（如 HTML、JavaScript）并渲染（显示）网页。所以，通常所谓的浏览器内核也就是浏览器所采用的渲染引擎，渲染引擎决定了浏览器如何显示网页的内容以及页面的格式信息。不同的浏览器内核对网页编写语法的解释也有不同，因此同一网页在不同的内核的浏览器里的渲染（显示）效果也可能不同，这也是网页编写者需要在不同内核的浏览器中测试网页显示效果的原因。
 
-浏览器内核包括 Blink、Gecko、WebKit 等。当前主流浏览器有 Google Chrome、Microsoft Edge、Apple Safari 和 Mozilla Firefox；其中 Chrome 与 Edge 使用 Blink 内核，Safari 使用 WebKit 内核，Firefox 使用 Gecko 内核。Opera、Brave 等浏览器也采用 Blink 内核。
+浏览器内核包括 Blink、Gecko、WebKit 等。当前主流浏览器有 Google Chrome、Microsoft Edge、Apple Safari 和 Mozilla Firefox；其中 Chrome 与 Edge 使用 **Blink** 内核，Safari 使用 **WebKit** 内核，Firefox 使用 **Gecko** 内核。Opera、Brave 等浏览器也采用 Blink 内核。
 
 国内常见的浏览器还有 360 安全浏览器、360 极速浏览器、搜狗高速浏览器、傲游浏览器等，当前多采用 Blink 内核（极速模式），部分保留兼容模式以适配旧版网页。下面介绍几种主要的内核。
 

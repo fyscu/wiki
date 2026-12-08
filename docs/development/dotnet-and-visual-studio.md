@@ -13,9 +13,9 @@ updated: 2026-12-07
 
 ## .NET 家族
 
-.NET 平台包含 .NET Framework 与跨平台的 .NET（早期称 .NET Core）。.NET Framework 随 Windows 分发，其生命周期与所依赖的 Windows 版本一致，4.8 是最后一个主版本，仍有大量旧程序依赖它。
+.NET 平台包含 .NET Framework 与跨平台的 .NET（早期称 .NET Core）。.NET Framework 随 Windows 分发，其生命周期与所依赖的 Windows 版本一致，**4.8 是最后一个主版本**，仍有大量旧程序依赖它。
 
-跨平台 .NET 每年 11 月发布一个新主版本，奇数年为长期支持（LTS）版本，支持三年；偶数年为标准期限支持（STS）版本，支持两年。截至 2026 年 12 月，受支持的版本为 .NET 10（LTS，支持至 2028 年 11 月）与 .NET 11（STS）。开发新项目时优先选择受支持的版本。
+跨平台 .NET 每年 11 月发布一个新主版本，**奇数年为长期支持（LTS）版本，支持三年**；**偶数年为标准期限支持（STS）版本，支持两年**。截至 2026 年 12 月，受支持的版本为 .NET 10（LTS，支持至 2028 年 11 月）与 .NET 11（STS）。开发新项目时优先选择受支持的版本。
 
 ## Microsoft Visual Studio
 

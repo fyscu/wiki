@@ -15,7 +15,7 @@ updated: 2026-12-07
 
 如今系统种类繁多，从 Linux 到 Windows 再到 macOS 等等，不同种类系统的安装方式不同，在这里主要介绍 windows 系统的安装方式及注意事项。
 
-重装前备份文件，记下已安装的 Windows 版本和激活状态。启用 BitLocker 时，保存恢复密钥。Windows 10 已于 2025 年 10 月 14 日结束支持，新装系统建议选择 Windows 11。
+**重装前备份文件**，记下已安装的 Windows 版本和激活状态。启用 BitLocker 时，保存恢复密钥。Windows 10 **已于 2025 年 10 月 14 日结束支持**，新装系统建议选择 Windows 11。
 
 ## Windows 系统的种类
 

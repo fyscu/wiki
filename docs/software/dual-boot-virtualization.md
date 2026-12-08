@@ -20,6 +20,6 @@ updated: 2026-12-07
 
 全部安装完成后重新启动，在启动菜单中选择需要进入的系统。
 
-安装顺序会影响引导配置，常见做法是先装 Windows，再装 Linux，由后装的系统接管启动菜单。使用 UEFI 时，各系统可共用 EFI 系统分区（ESP），并保留各自的引导目录。现有系统启用 BitLocker 时，先暂停 BitLocker 并保存恢复密钥，再调整分区或安装另一套系统。
+安装顺序会影响引导配置，常见做法是**先装 Windows，再装 Linux**，由后装的系统接管启动菜单。使用 UEFI 时，各系统可共用 EFI 系统分区（ESP），并保留各自的引导目录。现有系统启用 BitLocker 时，**先暂停 BitLocker 并保存恢复密钥**，再调整分区或安装另一套系统。
 
 只想临时体验其他系统时，可先阅读[创建和使用虚拟机](../development/virtual-machines.md)。Intel Mac 用户可参见 [macOS 恢复与 Boot Camp](mac-recovery-bootcamp.md)。
