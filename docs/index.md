@@ -1,6 +1,11 @@
 ---
 title: 飞扬 Wiki
 description: 四川大学飞扬俱乐部的硬件维修、校园网络、数字生活和技术实践知识库。
+doc_id: 01m99pjvkwek20m2b09bp73f0c
+owners: [maintenance-team]
+tags:
+  - 站点导航
+updated: 2026-12-06
 ---
 
 # 飞扬 Wiki

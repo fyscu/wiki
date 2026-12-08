@@ -1,3 +1,14 @@
+---
+title: "文档内容约定"
+description: 写作约定：说明适用范围、保留来源、保护数据。
+doc_id: 01m99pjvkyt8q0mde8mxjd875n
+owners: [maintenance-team]
+tags:
+  - 文档规范
+  - 共建
+updated: 2026-12-06
+---
+
 # 文档内容约定
 
 ## 记录适用范围

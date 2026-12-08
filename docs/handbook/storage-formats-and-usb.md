@@ -1,6 +1,12 @@
 ---
 title: "GB、GiB 与 USB 接口"
 description: "分清十进制与二进制容量单位，并了解常见 USB 与雷电版本的速率、命名与兼容性。"
+doc_id: 01m99pjvkt3y581rq9jvgm89th
+owners: [maintenance-team]
+tags:
+  - 存储
+  - 接口
+updated: 2026-12-07
 ---
 
 # GB、GiB 与 USB 接口

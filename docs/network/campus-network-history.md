@@ -1,9 +1,13 @@
 ---
 title: "四川大学校园网接入与排障"
-description: 川大校园网官方入口及原手册记录的各校区接入方式。
+description: 川大校园网官方入口及各校区接入方式。
 doc_id: 01m1zwvt7k7ba6rzkr0zyy1yb7
 manual_pages: [112, 115]
 owners: [maintenance-team]
+tags:
+  - 网络
+  - 校园网
+updated: 2026-12-07
 ---
 
 # 四川大学校园网接入与排障

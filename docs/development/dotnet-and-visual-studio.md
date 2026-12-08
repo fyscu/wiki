@@ -1,6 +1,12 @@
 ---
 title: ".NET 与 Visual Studio"
 description: "了解 .NET Framework 运行环境和 Visual Studio 集成开发环境。"
+doc_id: 01m99pjvk5nsfyt9bna33ksyq9
+owners: [maintenance-team]
+tags:
+  - 开发环境
+  - Windows
+updated: 2026-12-07
 ---
 
 # .NET 与 Visual Studio

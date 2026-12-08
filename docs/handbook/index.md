@@ -1,6 +1,12 @@
 ---
 title: 故障速查
-description: 按不开机、进水、蓝屏、断网等常见症状找到对应的排查指南。
+description: 不开机、进水、蓝屏、断网等常见症状找到对应的排查指南。
+doc_id: 01m99pjvkgmnt8zf8455s08n40
+owners: [maintenance-team]
+tags:
+  - 故障排查
+  - 索引
+updated: 2026-12-06
 ---
 
 # 故障速查

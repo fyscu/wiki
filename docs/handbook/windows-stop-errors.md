@@ -1,6 +1,13 @@
 ---
 title: "Windows 蓝屏排查"
 description: "记录停止代码，并依次检查内存、硬盘、软件、散热和硬件变化。"
+doc_id: 01m99pjvkvkmqmw160ek4am1jb
+owners: [maintenance-team]
+tags:
+  - Windows
+  - 蓝屏
+  - 故障排查
+updated: 2026-12-07
 ---
 
 # Windows 蓝屏排查

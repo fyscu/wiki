@@ -1,18 +1,17 @@
 ---
 title: 电源状态、UEFI 与 MBR/GPT 引导
-description: 原手册的待机、休眠、睡眠介绍，以及传统 BIOS 与 UEFI 的引导差异。
+description: 待机、休眠、睡眠介绍，以及传统 BIOS 与 UEFI 的引导差异。
 doc_id: 01m1zwvt7kpsfh3c1crdmgw6a0
 manual_pages:
   - 64
   - 71
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - UEFI
   - GPT
   - 休眠
   - 启动
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 电源状态、UEFI 与 MBR/GPT 引导

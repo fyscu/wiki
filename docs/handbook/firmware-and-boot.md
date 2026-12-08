@@ -1,17 +1,16 @@
 ---
 title: 启动链、BIOS 与固件设置
-description: 原手册介绍的加电自检、Windows 引导过程和 BIOS 设置。
+description: 加电自检、Windows 引导过程和 BIOS 设置。
 doc_id: 01m1zwvt7kj267y5f0ahgzgxf3
 manual_pages:
   - 56
   - 64
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 启动
   - BIOS
   - 固件
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 启动链、BIOS 与固件设置

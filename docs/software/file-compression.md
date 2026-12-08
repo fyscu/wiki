@@ -1,6 +1,12 @@
 ---
 title: "文件压缩与归档"
 description: "通过例子理解无损压缩、有损压缩、字典编码，以及归档与常用压缩格式。"
+doc_id: 01m99pjvm5qnpa3rpksc9ahp8y
+owners: [maintenance-team]
+tags:
+  - 压缩
+  - 文件管理
+updated: 2026-12-07
 ---
 
 # 文件压缩与归档

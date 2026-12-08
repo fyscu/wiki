@@ -4,6 +4,11 @@ description: 网络基础术语、网络分层及拨号、ADSL 与光纤接入�
 doc_id: 01m1zwvt7ks51h8v3sjgjn546v
 manual_pages: [90, 98]
 owners: [maintenance-team]
+tags:
+  - 网络
+  - DNS
+  - IP
+updated: 2026-12-07
 ---
 
 # 网络基础：IP、DNS 与 DHCP

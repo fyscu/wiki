@@ -5,14 +5,13 @@ doc_id: 01m1zwvt7k1cs6v93vrvst0x1p
 manual_pages:
   - 72
   - 77
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 硬盘
   - MBR
   - GPT
   - 数据恢复
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 磁盘物理结构与分区表

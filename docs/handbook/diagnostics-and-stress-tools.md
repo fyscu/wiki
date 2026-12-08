@@ -1,6 +1,12 @@
 ---
 title: "硬件检测、健康检查与压力测试"
 description: "用图吧工具箱及 CPU-Z、GPU-Z、HD Tune、AIDA64、3DMark 读取硬件信息或检查稳定性。"
+doc_id: 01m99pjvkb7jnhzwmqemfrm77x
+owners: [maintenance-team]
+tags:
+  - 硬件
+  - 工具
+updated: 2026-12-07
 ---
 
 # 硬件检测、健康检查与压力测试

@@ -5,12 +5,11 @@ doc_id: 01m1zwvt7kbh6fqxsp3dn31fjc
 manual_pages:
   - 9
   - 16
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 硬件
   - 计算机基础
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 计算机工作方式与设备形态

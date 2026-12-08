@@ -1,6 +1,13 @@
 ---
 title: "软件卸载与 DLL 缺失"
 description: "卸载工具、系统清理软件和 DLL 缺失排查。"
+doc_id: 01m99pjvm9cv1mawqacprfzf3q
+owners: [maintenance-team]
+tags:
+  - 工具
+  - 卸载
+  - Windows
+updated: 2026-12-07
 ---
 
 # 软件卸载与 DLL 缺失

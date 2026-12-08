@@ -1,6 +1,13 @@
 ---
 title: "笔记本拆机准备与连接器识别"
 description: "拆机前的机况检查、工具和常见排线连接器。"
+doc_id: 01m99pjvkkj4cyzy589sxn0rey
+owners: [maintenance-team]
+tags:
+  - 拆机
+  - 硬件
+  - 维护
+updated: 2026-12-07
 ---
 
 # 笔记本拆机准备与连接器识别

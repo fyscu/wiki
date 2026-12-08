@@ -3,12 +3,12 @@ title: Windows 日常维护与快捷键
 description: 用任务管理器定位卡顿，维护存储与电源，并查找常用键盘快捷键。
 doc_id: 01m1zwvt7mr5vr3mskxkt7f7ba
 manual_pages: [167, 174]
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - Windows
   - 维护
   - 快捷键
+updated: 2026-12-07
 ---
 
 # Windows 日常维护与快捷键

@@ -1,7 +1,14 @@
 ---
 title: 创建和使用虚拟机
 description: 通过虚拟机练习安装 Linux、隔离开发环境，并理解虚拟磁盘、网络和快照。
+doc_id: 01m99pjvk64dvrfdw1ws2f60e2
 manual_pages: [160, 165]
+owners: [maintenance-team]
+tags:
+  - 虚拟机
+  - 开发环境
+  - Linux
+updated: 2026-12-07
 ---
 
 # 创建和使用虚拟机

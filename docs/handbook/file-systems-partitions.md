@@ -1,18 +1,17 @@
 ---
 title: 文件系统、分区与 SSD 使用
-description: 对照手册认识文件系统、Windows 磁盘管理、SSD 和 4K 对齐。
+description: 认识文件系统、Windows 磁盘管理、SSD 和 4K 对齐。
 doc_id: 01m1zwvt7k8phpnsq6e1j4by46
 manual_pages:
   - 78
   - 89
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 硬盘
   - 文件系统
   - SSD
   - 分区
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 文件系统、分区与 SSD 使用

@@ -1,3 +1,14 @@
+---
+title: "参与贡献"
+description: 补充知识、把论坛讨论整理成文章，以及提交修改的流程。
+doc_id: 01m99pjvk3bdyk8ww4c04dvc8p
+owners: [maintenance-team]
+tags:
+  - 共建
+  - 文档规范
+updated: 2026-12-06
+---
+
 # 参与贡献
 
 ## 补充经验

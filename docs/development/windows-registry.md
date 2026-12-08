@@ -3,6 +3,11 @@ title: Windows 注册表与 .reg 文件
 description: 识别注册表的根键、子键和值，按范围导出备份并检查 REG 文件。
 doc_id: 01m1zwvt7kf44gj1k7dajqmp2s
 manual_pages: [124, 129]
+owners: [maintenance-team]
+tags:
+  - 注册表
+  - Windows
+updated: 2026-12-07
 ---
 
 # Windows 注册表与 .reg 文件

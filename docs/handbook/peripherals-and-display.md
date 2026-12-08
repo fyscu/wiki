@@ -5,13 +5,12 @@ doc_id: 01m1zwvt7kg4yppy3ckdchn464
 manual_pages:
   - 44
   - 52
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 硬件
   - 显示器
   - 外设
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 显示器、键盘、鼠标与机身材料

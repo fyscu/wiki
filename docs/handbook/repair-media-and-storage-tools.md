@@ -1,6 +1,13 @@
 ---
 title: "启动介质、分区与数据恢复工具"
-description: "原手册中的启动 U 盘、分区、测速和数据恢复工具。"
+description: "启动 U 盘、分区、测速和数据恢复工具。"
+doc_id: 01m99pjvkrv75wnwd33ef1g8t2
+owners: [maintenance-team]
+tags:
+  - 数据恢复
+  - 启动
+  - 工具
+updated: 2026-12-07
 ---
 
 # 启动介质、分区与数据恢复工具

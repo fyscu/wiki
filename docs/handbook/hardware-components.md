@@ -5,15 +5,14 @@ doc_id: 01m1zwvt7k1106anrpg34crvcj
 manual_pages:
   - 16
   - 44
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 硬件
   - 主板
   - CPU
   - 内存
   - 存储
-updated: 2026-09-08T00:00:00.000Z
+updated: 2026-12-07
 ---
 
 # 核心硬件与接口识别

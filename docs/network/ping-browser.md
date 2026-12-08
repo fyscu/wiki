@@ -4,6 +4,11 @@ description: 宽带连接错误、ping 分层诊断及常见浏览器内核介�
 doc_id: 01m1zwvt7kee904w3hc30czz8x
 manual_pages: [115, 123]
 owners: [maintenance-team]
+tags:
+  - 网络
+  - 故障排查
+  - 浏览器
+updated: 2026-12-07
 ---
 
 # 连接故障与 ping 诊断

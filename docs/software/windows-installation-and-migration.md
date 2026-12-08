@@ -3,13 +3,13 @@ title: 安装 Windows 与迁移系统
 description: 区分就地重装和全新安装，按 UEFI、分区与启动条件完成 Windows 安装或换盘迁移。
 doc_id: 01m1zwvt7kd4z7tjqsbfe8nqaz
 manual_pages: [143, 159]
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - Windows
   - 系统安装
   - UEFI
   - SSD
+updated: 2026-12-07
 ---
 
 # 安装 Windows 与迁移系统

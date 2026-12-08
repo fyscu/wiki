@@ -1,6 +1,12 @@
 ---
 title: "电脑使用与日常保养"
 description: "文件整理与备份、卸载、U 盘弹出和电脑散热等使用习惯。"
+doc_id: 01m99pjvkaghsw1jh1y44t3t7j
+owners: [maintenance-team]
+tags:
+  - 维护
+  - Windows
+updated: 2026-12-07
 ---
 
 # 电脑使用与日常保养

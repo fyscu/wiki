@@ -5,13 +5,12 @@ doc_id: 01m1zwvt7md7qx81cnshremymb
 manual_pages:
   - 201
   - 207
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 软件安装
   - 历史资料
   - 许可
-updated: ''
+updated: 2026-12-07
 ---
 
 # 安装 Adobe 与 AutoCAD

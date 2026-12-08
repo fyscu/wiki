@@ -1,6 +1,13 @@
 ---
 title: "笔记本进水急救"
 description: "进水后先断电和停止开机，处理表面液体后尽快送检。"
+doc_id: 01m99pjvkm1dxmft7fy70z6ffp
+owners: [maintenance-team]
+tags:
+  - 进水
+  - 维护
+  - 硬件
+updated: 2026-12-07
 ---
 
 # 笔记本进水急救

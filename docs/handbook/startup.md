@@ -5,7 +5,7 @@ doc_id: 01arz3ndektsv4rrffq69g5fav
 manual_pages: [55, 59]
 owners: [maintenance-team]
 tags: [启动, 硬件, Windows]
-updated: 2026-09-07
+updated: 2026-12-07
 ---
 
 # 计算机启动与排障

@@ -3,11 +3,11 @@ title: 双系统安装与启动
 description: 了解双系统的安装条件、启动选择与现有系统的保护方式。
 doc_id: 01m1zwvt7k8nz0kn2qfm5qxhw0
 manual_pages: [160]
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 双系统
   - Windows
+updated: 2026-12-07
 ---
 
 # 双系统安装与启动

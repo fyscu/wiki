@@ -3,13 +3,13 @@ title: 认识 Windows、macOS 和 Linux
 description: 了解操作系统怎样管理硬件与程序，并按设备、外设和软件需求选择平台。
 doc_id: 01m1zwvt7k467zaq1xsrjzzsrx
 manual_pages: [52, 55]
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - 操作系统
   - Windows
   - Linux
   - macOS
+updated: 2026-12-07
 ---
 
 # 认识 Windows、macOS 和 Linux

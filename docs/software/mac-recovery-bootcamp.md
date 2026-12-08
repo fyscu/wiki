@@ -3,12 +3,12 @@ title: macOS 恢复与 Boot Camp
 description: 按 Mac 芯片类型进入恢复环境，了解 Intel Mac 使用 Boot Camp 安装 Windows 的条件。
 doc_id: 01m1zwvt7mc7ayac91wsymaaaj
 manual_pages: [165]
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - macOS
   - Boot Camp
   - 历史资料
+updated: 2026-12-07
 ---
 
 # macOS 恢复与 Boot Camp

@@ -4,6 +4,11 @@ description: 网络修复工具、IP 与 DNS 设置、无线路由器配置与 W
 doc_id: 01m1zwvt7kf3k4jgf40akkqtra
 manual_pages: [99, 112]
 owners: [maintenance-team]
+tags:
+  - 网络
+  - 路由器
+  - 故障排查
+updated: 2026-12-07
 ---
 
 # 家庭网络与路由器排障

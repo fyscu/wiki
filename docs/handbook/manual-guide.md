@@ -1,6 +1,12 @@
 ---
 title: 维修手册导览
-description: 按俱乐部原维修手册的十一章查找对应的 Wiki 文章和印刷页码。
+description: 查找对应的 Wiki 文章和纸质版的印刷页码。
+doc_id: 01m99pjvknps8eb1cyhq8g3q9p
+owners: [maintenance-team]
+tags:
+  - 手册
+  - 索引
+updated: 2026-12-06
 ---
 
 # 维修手册导览

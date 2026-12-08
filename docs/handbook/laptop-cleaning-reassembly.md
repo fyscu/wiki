@@ -1,10 +1,14 @@
 ---
 title: 笔记本拆机清灰与复装检查
-description: 按手册示例了解内存、网卡、键盘、散热模块的拆装顺序。
+description: 了解内存、网卡、键盘、散热模块的拆装顺序。
+doc_id: 01m99pjvkhffnc09je5z6b04a1
 manual_pages: []
-owners: []
-tags: []
-updated: ''
+owners: [maintenance-team]
+tags:
+  - 拆机
+  - 维护
+  - 硬件
+updated: 2026-12-07
 ---
 
 # 笔记本拆机清灰与复装检查

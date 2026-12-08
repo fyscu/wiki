@@ -3,12 +3,12 @@ title: Windows 重装前的准备
 description: 查清版本、授权、处理器架构与加密状态，备份资料后再制作 Windows 安装介质。
 doc_id: 01m1zwvt7kt4qaz9phj7bh3f09
 manual_pages: [139, 143]
-owners:
-  - maintenance-team
+owners: [maintenance-team]
 tags:
   - Windows
   - 系统安装
   - 备份
+updated: 2026-12-07
 ---
 
 # Windows 重装前的准备
